@@ -5,7 +5,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/01introduction.pdf)
 * Jupyter notebooks: 
-    * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)] 
+    * [Console I/O and Variables](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)
     * Created or modified in class
         * [Hello, World!](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/HelloWorld.ipynb)
@@ -14,8 +14,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 
 ### Class 2:
 * Jupyter notebooks: 
-    * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
+    * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
     * Created or modified in class
         * [Data types and operations](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
@@ -23,8 +22,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupy
 
 ### Class 3:
 * Jupyter notebooks: 
-    * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb)
+    * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb)
     * Created or modified in class
         * [Collections and first taste of plots](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
@@ -32,8 +30,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupy
 
 ### Class 4:
 * Jupyter notebooks: 
-    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
+    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
@@ -41,12 +38,10 @@ https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupy
 
 ### Class 5:
 * Jupyter notebooks: 
-    * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/05Functions.ipynb)
+    * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/05Functions.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/05Functions.ipynb)
         * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
-    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
+    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
@@ -55,8 +50,7 @@ https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupy
 
 ### Class 6:
 * Jupyter notebooks: 
-    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
+    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
        * Files imported by the main jupyter notebook to be put in the same folder of the main file.
          * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/test_import_py.py)
@@ -69,11 +63,9 @@ https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupy
 
 ### Class 7:
 * Jupyter notebooks: 
-  * [Course closing](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/07Course_closing.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/07Course_closing.ipynb)
+  * [Course closing](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/07Course_closing.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/07Course_closing.ipynb)  
-  * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) [[rendered]](
-https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
+  * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
@@ -90,10 +82,9 @@ Images, CSV files and other files necessary in some of the notebooks
 ### Class 1: 
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
-[[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)]
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
 
-    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)]
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
     * Created or modified in class
       - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
@@ -101,7 +92,7 @@ Images, CSV files and other files necessary in some of the notebooks
 
 ### Class 2: 
 * Jupyter notebooks: 
-    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)]
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)
 
 * KNIME material
@@ -117,13 +108,13 @@ Images, CSV files and other files necessary in some of the notebooks
 
 ### Class 3: 
 - Jupyter notebooks: 
-  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)]
+  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
    - [NLP project description](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU#scrollTo=1rEC5B5T4oam)
 
 ### Class 4: 
 - Jupyter notebooks: 
-  - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) [[rendered](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)]
+  - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
      - [Modified in class](url)
 
