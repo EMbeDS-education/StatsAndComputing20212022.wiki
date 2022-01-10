@@ -11,9 +11,6 @@ You can click on the links below, or use the ones in the right-sidebar
 - [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD)
 - [Programming and Data Analytics](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA)
 
-Please find the general calendar at:
-- [General calendar](https://docs.google.com/viewer?url=https://github.com/EMbeDS-education/StatsAndComputing20202021/raw/main/GeneralCalendar.pdf)
-
 
 ---
 ## Disclaimer:
