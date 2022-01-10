@@ -40,13 +40,9 @@
 
 ---
 ## Projects
-### Oral Presentations - 3:00-6:00pm Thur April 1, 2021 :
+### Oral Presentations - TIME DATE, 2022:
 
-1. Carlo Bosio, Michele Bersani, Federico Luisiani (SSSA Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/Bersani-Bosio-Lusiani.pdf)
-2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/DAgostino-Ronga-Pittalis-Carlotti.pdf)
-3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/Ghigi-Marincioni-Fusar%20Bassini.pdf)
-4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/Fan-Michelis_Perniola-Wall.pptx)
-5. Kevin Pirazzi Maffiola (PhD Management) TSL1, TSL2, Ekaterina Kirillova (MAIN) TSL 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/Kirillova-Pirazzi.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN) SLLD 1/2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/filename.pdf)
 
 **Instructions**
 
@@ -62,13 +58,9 @@ _Some parameters_:
 * Group members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time and that the transitions between group members are smooth.
 
-### Written Reports - due on Fri April 9, 2021.
+### Written Reports - due on DATE, 2022.
 
-1. Carlo Bosio, Michele Bersani, Federico Luisiani (SSSA Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/TSL_Report_Bersani_Bosio_Lusiani.pdf)
-2. Matteo Ronga, Bernardo D’Agostino, Laura Pittalis, Pietro Carlotti (SSSA Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/TSL_Report_Pittalis_DAgostino_Ronga_Carlotti.pdf)
-3. Andrea Ghigi, Alessandro Marincioni, Luca Fusar Bassini (SSSA, SNS Allievi) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/TSL_Report_Ghigi_Marincioni_Fusarbassini.pdf)
-4. Tommaso Perniola, Luisa Wall, Filippo Michelis, Yijiang Fan (SSSA Allievi) TSL1, TSL 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/TSL_Report_Fan_Michelis_Perniola_Wall.pdf)
-5. Kevin Pirazzi Maffiola (PhD Management) TSL1, TSL2, Ekaterina Kirillova (MAIN) TSL 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/TSL_Report_Kirillova_Pirazzi.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN/PhD Management) SLLD 1/2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/filename.pdf)
 
 **Instructions**
 
