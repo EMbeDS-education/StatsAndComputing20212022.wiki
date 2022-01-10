@@ -69,16 +69,16 @@ Loosely follow the format of a short journal article. Prepare the report includi
 * Abstract (a summary with a clever spin)
 * Introduction (articulate background and motivation)
 * Methods 
-> - Short description of data and preprocessing steps
-> - Short description of computational and statistical methodology used
+  - Short description of data and preprocessing steps
+  - Short description of computational and statistical methodology used
 * Results
-> - Description of results obtained; tables and figures
+  - Description of results obtained; tables and figures
 * Discussion
-> - Scientific interpretation of results, as applicable
-> - Description of future plans to pursue this line of research
+  - Scientific interpretation of results, as applicable
+  - Description of future plans to pursue this line of research
 * Appendix 
-> - More details on Methods
-> - You may also report on techniques that you explored and discarded 
+  - More details on Methods
+ - You may also report on techniques that you explored and discarded 
 * References (as complete as you can).
 
 Try not to exceed 15 pages, excluding Appendix and References.
