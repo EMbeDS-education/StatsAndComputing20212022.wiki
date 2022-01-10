@@ -5,15 +5,17 @@ Please use the right-sidebar to navigate the pages of interest.
 ***
 
 
-**SYLLABUS INFORMATION** (_as of Jan 24, 2021 –- subject to change_)
+**SYLLABUS INFORMATION** (_as of Jan 10, 2022 –- subject to change_)
 
-**Instructor**: Chiara Seghieri (chiara.seghieri@santannapisa.it)
+**Instructor**: Chiara Seghieri (chiara.seghieri@santannapisa.it), Gaia Bertarelli (gaia.bertarelli@santannapisa.it)
  
 **Language**: Italian
 
-**Duration**: 10h, February 2 – February 12, 2021.
+**Duration**: 20h, February 14 – March 04, 2022.
 
-**Description**: This course intends to provide a review of the elements of statistical inference when
+**TO BE UPDATED FROM HERE ON**
+
+**Description**:  This course intends to provide a review of the elements of statistical inference when
 applied to realistic problems and real data through integration of reviewing statistical theory with
 teaching data processing and analysis using STATA Software. The content will include topics selected
 from the following areas:
@@ -47,4 +49,3 @@ lectures sessions will be provided as needed, as we adapt to evolving epidemic c
 
 
 **Prerequisites**: A working knowledge of probability and descriptive statistics.
-
