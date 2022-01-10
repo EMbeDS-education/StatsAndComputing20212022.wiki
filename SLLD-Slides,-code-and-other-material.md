@@ -40,7 +40,7 @@
 
 ---
 ## Projects
-### Oral Presentations - TIME DATE, 2022:
+### Oral Presentations - [TIME] [DATE], 2022:
 
 1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN) SLLD 1/2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
 
@@ -58,7 +58,7 @@ _Some parameters_:
 * Group members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time and that the transitions between group members are smooth.
 
-### Written Reports - due on DATE, 2022.
+### Written Reports - due on [DATE], 2022.
 
 1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN/PhD Management) SLLD 1/2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 
