@@ -7,7 +7,9 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **SYLLABUS INFORMATION** (_as of Jan 10, 2022 –- subject to change_)
 
-**Instructor**: Chiara Seghieri (chiara.seghieri@santannapisa.it), Gaia Bertarelli (gaia.bertarelli@santannapisa.it)
+**Instructor**: 
+- Chiara Seghieri (chiara.seghieri@santannapisa.it), 
+- Gaia Bertarelli (gaia.bertarelli@santannapisa.it)
  
 **Language**: Italian
 
