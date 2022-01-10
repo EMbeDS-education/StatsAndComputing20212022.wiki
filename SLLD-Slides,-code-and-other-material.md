@@ -1,48 +1,48 @@
 ## Module 1
 ### Lecture 1 and 2: 
-* [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/1_Clustering_Outline.pdf)
-* [Clustering Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/clustering)
+* [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/1_Clustering_Outline.pdf)
+* [Clustering Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/clustering)
 
 ### Lecture 3:
-* [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/2_PCA_Outline.pdf)
-* [PCA Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/PCA)
+* [PCA Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/2_PCA_Outline.pdf)
+* [PCA Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/PCA)
 
 ### Lecture 4:
-* [Classification Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/3_Classification_Outline.pdf)
-* [Classification Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/classification)
+* [Classification Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/3_Classification_Outline.pdf)
+* [Classification Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/classification)
 
 ### Lecture 5:
-* [Smooothing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/4_Smoothing_Outline.pdf)
-* [Smooothing Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/smoothing)
+* [Smooothing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/4_Smoothing_Outline.pdf)
+* [Smooothing Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/smoothing)
 * [Smooothing Info and Demos](https://rafalab.github.io/dsbook/smoothing.html) from a course by Rafael A. Irizarry
 
 ### Lecture 6:
-* [Cross Validation Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/5_Cross_Validation_Outline.pdf) 
-* [Cross Validation Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/crossvalidation)
+* [Cross Validation Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/5_Cross_Validation_Outline.pdf) 
+* [Cross Validation Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/crossvalidation)
 
 ### Lecture 7:
-* [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/6_Resampling_Outline.pdf)
-* [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/resampling)
+* [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/6_Resampling_Outline.pdf)
+* [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/resampling)
 
 ---
 ## Module 2
 ### Lecture 8: 
-* [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/7_Ridge_and_LASSO_Outline.pdf)
-* [Ridge and LASSO Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/ridge_lasso)
+* [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Ridge_and_LASSO_Outline.pdf)
+* [Ridge and LASSO Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/ridge_lasso)
 
 ### Lecture 9:
-* [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/8_Feature_Selection_Outline.pdf)
-* [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/subset)
+* [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/8_Feature_Selection_Outline.pdf)
+* [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/subset)
 
 ### Lecture 10:
-* [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/TSL/slides/9_Supervised_Dim_Red_Outline.pdf)
-* [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/TSL/practicum/Supervised%20dimensional%20reduction)
+* [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Supervised_Dim_Red_Outline.pdf)
+* [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/Supervised%20dimensional%20reduction)
 
 ---
 ## Projects
 ### Oral Presentations - TIME DATE, 2022:
 
-1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN) SLLD 1/2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/projects/filename.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN) SLLD 1/2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
 
 **Instructions**
 
@@ -60,7 +60,7 @@ _Some parameters_:
 
 ### Written Reports - due on DATE, 2022.
 
-1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN/PhD Management) SLLD 1/2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/TSL/reports/filename.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN/PhD Management) SLLD 1/2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 
 **Instructions**
 
