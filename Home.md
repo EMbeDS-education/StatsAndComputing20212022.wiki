@@ -20,6 +20,6 @@ You can click on the links below, or use the ones in the right-sidebar
   * Remotely, using WebEx
 * Before each class, we will provide information to attend remotely using WebEx
 * Students interested in attending in presence should reserve a seat using the links in the right-sidebar [the document will be created later on]
-  * Reservations operate on first-come-first-served bases
+  * Reservations operate on first-come-first-served bases, with priority for Allievi Ordinari of the School
   * The document has a counter indicating the seats still available for each class
 * After each class, please mark your attendance using the link in the right-sidebar
