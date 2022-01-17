@@ -14,7 +14,7 @@ You can click on the links below, or use the ones in the right-sidebar
 
 ---
 ## Disclaimer:
-* Allievi Ordinari of the SSSA School have to attend the course in presence unless not explicitly justified (e.g., if abroad due to Erasmus)
+* Allievi Ordinari of the SSSA School should attend the course in presence unless not explicitly justified (e.g., if abroad due to Erasmus)
 * Due to the pandemic and to the interest of further students, we will try to perform the courses in blended mode with students attending
   * In presence, in the indicated classrooms
   * Remotely, using WebEx
