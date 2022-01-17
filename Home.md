@@ -14,12 +14,11 @@ You can click on the links below, or use the ones in the right-sidebar
 
 ---
 ## Disclaimer:
-* Due to the pandemic, we will try to perform the courses in blended mode with students attending
+* Allievi Ordinari of the SSSA School have to attend the course in presence unless not explicitly justified (e.g., if abroad due to Erasmus)
+* Due to the pandemic and to the interest of further students, we will try to perform the courses in blended mode with students attending
   * In presence, in the indicated classrooms
   * Remotely, using WebEx
-* Before each class, we will 
-  * Confirm whether the students are allowed in the classroom
-  * Provide information to attend remotely using WebEx
+* Before each class, we will provide information to attend remotely using WebEx
 * Students interested in attending in presence should reserve a seat using the links in the right-sidebar
   * Reservations operate on first-come-first-served bases
   * The document has a counter indicating the seats still available for each class
