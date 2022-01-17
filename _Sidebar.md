@@ -6,12 +6,12 @@
 
 ## Course-specific
 ### [AS](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/AS)
-* [Reserve seat & mark attendance](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1245551555)
+* [Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/AS-Slides,-code-and-other-material)
 ### [SLLD](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD)
-* [Reserve seat & mark attendance](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=1198737376)
+* [Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD-Slides,-code-and-other-material)
 ### [PDA](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA)
-* [Enrol & Reserve seat & mark attendance](https://docs.google.com/spreadsheets/d/1mJuChrUBFfLHJXjtGl6oi6ZFpJ2aozwBrvPjliMpfDA/edit#gid=0)
+* [Enrol & Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA-Setup-your-machine)
