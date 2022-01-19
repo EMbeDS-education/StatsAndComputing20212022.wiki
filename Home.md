@@ -12,7 +12,7 @@ You can click on the links below, or use the ones in the right-sidebar
 - [Programming and Data Analytics](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA)
 
 ---
-Further material can be found in the [DataCamp Academic Group](https://www.datacamp.com/groups/shared_links/fbc16c7ee770005a59002b7d815b6c6eda53b9e098ce1a50765471e5abbdea68) created for the courses
+Interested students can find further material in the [DataCamp Academic Group](https://www.datacamp.com/groups/shared_links/fbc16c7ee770005a59002b7d815b6c6eda53b9e098ce1a50765471e5abbdea68) created for the courses
 - This resource will be available for free for about 6 months from the beginning of the courses
 - We thank [Lorenzo Testa](mailto:l.testa@santannapisa.it) for handling this.
 
