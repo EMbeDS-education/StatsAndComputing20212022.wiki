@@ -58,7 +58,10 @@ Slides and other support materials for this course (together with those for Appl
 
 _Note: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports at the end of Module 2. If their numbers will not allow to readily form groups, they will work individually._ 
 
-**Attendance**: Due to restriction imposed by the COVID-19 epidemics, we expect lectures and Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in use at the Sant’Anna School. However, classrooms have been reserved at the Sant’Anna School (Sede Centrale). If circumstances allow it, these classrooms can be used by at least part of the students to attend sessions in person. Prior to each session you will receive email with a WebEx link and information on whether, for that session, instructor and practicum coordinator will be physically in the classroom. Using the SLLD “Reserve a classroom seat & mark attendance” link at the Github Wiki (right-sidebar), you can access a spreadsheet where you can reserve classroom seats. Through the same spreadsheet you can self-record attendance – which will be matched with records from a roll call held at the beginning of each session. We strongly encourage students to find effective ways to interact and work together on their group projects, e.g., utilizing platforms such as MS Teams, Slack or similar. 
+**Attendance**: The course will be given in blended mode using the rooms specified in the general calendar as well as remotely on WebEx.
+Allievi Ordinari of Scuola Superiore Sant'Anna have to attend the classes in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). 
+
+All other attendees are allowed to attend in person only if enough seats are available, alternatively, they will have to attend remotely on WebEx. Previous editions of the course were run mostly online. 
 
 **Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the course Applied Statistics offered by Chiara Seghieri and Gaia Bertarelli (20h, February 14 - March 4, 2022). 
 
