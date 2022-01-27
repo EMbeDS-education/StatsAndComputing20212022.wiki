@@ -52,7 +52,10 @@ Students can attend single modules, therefore there will be an evaluation for ea
 - **Module 1**: Evaluation will be based on individual oral examinations on the topics covered in the course, starting from the students' solutions to the weekly assignments.
 - **Module 2**: Evaluation will be based on oral examinations, starting from group project work and written reports to be held/handed in at the end of the course. Each group will use a given dataset (or propose one of interest) and apply to it techniques described during the course. The project report consists of a jupyterlab notebook as those used by the lecturers.
 
-**Attendance**: The course will be given in blended mode using the rooms specified in the general calendar as well as remotely on WebEx.
+**Attendance**: The course will be given in blended mode using 
+- the rooms specified in the general calendar 
+- remotely on WebEx. The recurrent meeting link is: https://sssup.webex.com/meet/a.vandin
+
 Allievi Ordinari of Scuola Superiore Sant'Anna have to attend the classes in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). 
 
 All other attendees are allowed to attend in person only if enough seats are available, alternatively, they will have to attend remotely on WebEx. Previous editions of the course were run mostly online.
