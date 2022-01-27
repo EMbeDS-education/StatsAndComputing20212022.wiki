@@ -6,12 +6,9 @@
 
 ## Course-specific
 ### [AS](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/AS)
-* [Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/AS-Slides,-code-and-other-material)
 ### [SLLD](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD)
-* [Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD-Slides,-code-and-other-material)
 ### [PDA](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA)
-* [Enrol & Reserve seat & mark attendance]()
 * [Slides, code and other material](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA-Slides,-code-and-other-material)
 * [Setup your machine](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA-Setup-your-machine)
