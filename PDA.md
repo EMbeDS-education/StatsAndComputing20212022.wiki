@@ -57,5 +57,9 @@ Students can attend single modules, therefore there will be an evaluation for ea
 - remotely on WebEx. The recurrent meeting link is: https://sssup.webex.com/meet/a.vandin
 
 Allievi Ordinari of Scuola Superiore Sant'Anna have to attend the classes in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). 
+- For Module, the rooms for some of the classes do not have enough seats for all Allievi Ordinari.
+  - These are highlighted in yellow in the calendar of PDA1
+  - Information on how to handle this will be given during the first class of the course
+
 
 All other attendees are allowed to attend in person only if enough seats are available, alternatively, they will have to attend remotely on WebEx. Previous editions of the course were run mostly online.
