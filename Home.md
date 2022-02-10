@@ -24,3 +24,4 @@ Interested students can find further material in the [DataCamp Academic Group](h
 * Due to the pandemic and to the interest of further students, we will try to perform the courses in blended mode with students attending
   * In presence, in the indicated classrooms
   * Remotely, using WebEx
+* Please find more information in the specific page of each course
