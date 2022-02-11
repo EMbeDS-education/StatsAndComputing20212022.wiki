@@ -29,9 +29,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/03Collections.ipynb)
     * Created or modified in class
-        * [Collections and first taste of plots](https://github.com/EMbeDS-education/StatsAndComputi
-ng20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
+        * [Collections and first taste of plots](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Class02.xlsx)
 
 ### Class 4:
@@ -40,7 +39,7 @@ ng20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Class03.xlsx)
 
 ### Class 5:
@@ -53,7 +52,7 @@ ng20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Class04.xlsx)
 
 ### Class 6:
@@ -68,7 +67,7 @@ ng20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
            * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
     * Created or modified in class
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb) 
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb)
 
 ### Class 7:
 * Jupyter notebooks: 
@@ -78,7 +77,8 @@ ng20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
-    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/02DataTypesAndOperations_Assignments.ipynb)
+    
+  * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/07NumPy_Pandas_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Classes05_06.xlsx)
 ---
 ### Further material
