@@ -62,4 +62,4 @@ Allievi Ordinari of Scuola Superiore Sant'Anna have to attend the classes in per
   - Information on how to handle this will be given during the first class of the course
 
 
-All other attendees are allowed to attend in person only if enough seats are available, alternatively, they will have to attend remotely on WebEx. Previous editions of the course were run mostly online.
+All other attendees are allowed to attend in person only if enough seats are available (information on this is going to be provided via email). Alternatively, they will have to attend remotely on WebEx. Previous editions of the course were run mostly online.
