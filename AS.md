@@ -38,9 +38,12 @@ Andrea Vandin and Daniele Licari) will be made available through this page or pa
 
 **Attendance**:
 Due to restriction imposed by the COVID-19 epidemics, we expect lectures and
-Practicum sessions to be held online (with synchronous attendance) through the WebEx platform in
-use at the Sant’Anna School. The recurrent meeting link is:
-- [https://sssup.webex.com/meet/cseghieri](https://sssup.webex.com/meet/cseghieri)
+Practicum sessions to be held in presence and online (with synchronous attendance) through the WebEx platform in
+use at the Sant’Anna School. The recurrent meeting links are:
+- 15 Feb, 17 Feb, and 01 March:
+[https://sssup.webex.com/meet/g.bertarelli](https://sssup.webex.com/meet/g.bertarelli)
+- 03 - 07 - 10 - 15 March:
+[https://sssup.webex.com/meet/cseghieri](https://sssup.webex.com/meet/cseghieri)
 
 In addition to a roll call at the beginning of each meeting, a spreadsheet for **self-recording of
 attendance** is available at the link in the right-sidebar.
