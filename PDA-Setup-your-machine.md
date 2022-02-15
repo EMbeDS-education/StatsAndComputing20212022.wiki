@@ -12,7 +12,8 @@ You have two options:
 1. Visit the [JupyterLab Desktop](https://github.com/jupyterlab/jupyterlab-desktop)
 2. Download the version for your machine
 3. Install the downloaded package
-4. JupyterLab Desktop can be launched from the GUI of your operating system by clicking the application's icon 
+4. JupyterLab Desktop can be launched from the GUI of your operating system by clicking the application's icon, or by double clicking on a .ipynb file!
+
 
 ## Install Python (Option 2.1)
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3810/)
