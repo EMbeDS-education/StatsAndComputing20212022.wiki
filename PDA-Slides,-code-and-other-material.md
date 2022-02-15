@@ -128,4 +128,5 @@ Images, CSV files and other files necessary in some of the notebooks
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
      - [Modified in class](url)
 
-### More classes to be added 
+### More Materials
+- [The pythonic way of coding](https://www.python.org/dev/peps/pep-0008/)
