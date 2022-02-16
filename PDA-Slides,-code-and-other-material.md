@@ -132,3 +132,6 @@ Images, CSV files and other files necessary in some of the notebooks
 
 # More Materials
 - [The pythonic way of coding](https://www.python.org/dev/peps/pep-0008/)
+- [Necessary file if running the assignments locally on jupyterlab](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/assignments/auto_testing.py)
+  - Further files necessary for specific assignments
+    - TODO
