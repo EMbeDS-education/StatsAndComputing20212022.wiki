@@ -1,6 +1,8 @@
 ### Lecture 1 & 2: Getting started
 1. Planning a Quantitative Research: Population, Sample, type of studies
 and data, sampling methods. 
+* [Slides](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/Applied_Statistics_1.pdf)
+* [Slides part 2](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/Applied_Statistics_2.pdf)
 2. Quick review of Descriptive Statistics.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/1_class_02_02_21.pdf)
 * [Slides part2](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/2_class_04_02_21.pdf)
