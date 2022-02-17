@@ -2,6 +2,8 @@ We uploaded a collection of extra coding exercises on which you can _play_
 - These are __not curated__ and __only for the braves__ 😄 
 - These assignments require some extra manual steps, described below
 
+---
+
 Please visit [this page](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/PDA/extra_assignments)
 - You will find extra assignments grouped by topic (e.g., input, numbers, if, ...)
 
