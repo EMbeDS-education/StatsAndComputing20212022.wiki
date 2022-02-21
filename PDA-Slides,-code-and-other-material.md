@@ -53,6 +53,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
+    * Cool Assignment :sunglasses: : Reviews of The CaPythonE Restaurant [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/05Functions_TheCaPythone_Assignments.ipynb)
+       - We suggest you to do the first 2 or 3 assignments from the first set, then focus on this with our live help, then complete the others at home
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Class04.xlsx)
 
 ### Class 6:
