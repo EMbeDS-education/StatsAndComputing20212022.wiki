@@ -40,7 +40,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements_Assignments.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20202021_Class03.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20212022_Class03.xlsx)
 
 ### Class 5:
 * Jupyter notebooks: 
