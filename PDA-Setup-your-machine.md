@@ -16,15 +16,15 @@ You have two options:
 
 
 ## Install Python (Option 2.1)
-1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3810/)
-2. Download the version 3.8.10 of Python for your machine
+1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3910/)
+2. Download the version 3.9.10 of Python for your machine
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
     2. If requested, disable path length limit
 4. Test your Python installation
    1. Open a terminal (Unix, Mac OS) or command prompt (Windows - just search for cmd)
-   2. Type `python3 --version`. You should get: `Python 3.8.10`
-   3. Otherwise type `python --version`. You should get: `Python 3.8.10`
+   2. Type `python3 --version`. You should get: `Python 3.9.10`
+   3. Otherwise type `python --version`. You should get: `Python 3.9.10`
       * _NOTE: In the rest of this page we will refer as `python3` to either `python` or `python3` as used in these steps_
    4. Restart your machine
 
