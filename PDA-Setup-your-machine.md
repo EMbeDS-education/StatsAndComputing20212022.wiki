@@ -48,6 +48,7 @@ You have two options:
 4. [Optional] Install additional useful jupyter-lab extension
    1. Install a spell-checker for Markdown cells
       - `python3 -m pip install jupyter_contrib_nbextensions`
+      - `pip install jupyterlab-spellchecker`
       - `jupyter contrib nbextension install --user`
       - `jupyter nbextension enable spellchecker/main`
    2. Install a debugger (only for jupyter-lab 3 or superior)
