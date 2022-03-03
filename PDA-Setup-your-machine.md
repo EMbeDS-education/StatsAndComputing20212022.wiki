@@ -56,12 +56,15 @@ You have two options:
   
 
 At this point, you can start jupyter-lab in __any directory of your choice__, create a new notebook and select the kernel
+- It might happen that the spell-checker does not get correctly installed. 
+- Please click on the 'puzzle' icon shown below, enable extensions if asked, and search and the jupyter_lab_spellchecker plugin shown in the picture
+![](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyterlab_spell_checker.png)
 
 ## Test your system
 1. Open a terminal/command prompt
 2. Launch jupyter typing `jupyter-lab`
 3. A web browser should open showing something like
-![A screenshot of jupyter](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyterlab.png)
+![A screenshot of jupyter](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyterlab.png)
 4. Click on the Python logo with name env_pda_2022 (or on the one named Python 3)
 5. Next to '[ ]:' type `print('Hello, world!')`
 ![Hello, world!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/HelloWorldBefore.png)
