@@ -91,21 +91,35 @@ Images, CSV files and other files necessary in some of the notebooks
 ---
 
 # Module 2
-### Class 1: 
+### Classes 1-3: 
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
 
     * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
-    * Created or modified in class
-      - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
+
+    * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 
 
-### Class 2: 
-* Jupyter notebooks: 
-    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)
+### Class 4: 
+- Jupyter notebooks: 
+  - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+
+### Class 5: 
+- Jupyter notebooks: 
+  - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+
+### Class 6: 
+- Jupyter notebooks: 
+  - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
+
+
+### Class 7: 
 
 * KNIME material
   - [KNIME Workflows used in class](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/knime/PDA.knar)
@@ -117,18 +131,8 @@ Images, CSV files and other files necessary in some of the notebooks
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
     - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
 
-
-### Class 3: 
-- Jupyter notebooks: 
-  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
-   - [NLP project description](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU#scrollTo=1rEC5B5T4oam)
-
-### Class 4: 
-- Jupyter notebooks: 
-  - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
-     - [Modified in class](URL)
+### Class 8: 
+* Process-oriented Data Science: Process mining
 
 ---
 
