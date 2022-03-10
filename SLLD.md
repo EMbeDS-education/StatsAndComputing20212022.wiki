@@ -6,7 +6,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 ***
 
 
-**SYLLABUS INFORMATION** (_as of Mar 10, 2022 –- subject to change_)
+**SYLLABUS INFORMATION** (_as of March 10, 2022 –- subject to change_)
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
