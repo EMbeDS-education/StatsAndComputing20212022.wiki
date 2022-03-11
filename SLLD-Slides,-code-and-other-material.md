@@ -72,8 +72,7 @@ _Some parameters_:
 
 ### Written Reports - due on [DATE], 2022.
 
-1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2.  
-[Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 
 **Instructions**
 
