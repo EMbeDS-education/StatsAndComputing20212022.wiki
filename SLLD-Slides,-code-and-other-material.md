@@ -25,24 +25,33 @@
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/resampling)
 
 ---
-## Module 2
-### Lecture 8: 
+## Module 2 (UNDER CONSTRUCTION! posted slides are not in final version yet) 
+### Lecture 8 and 9: 
 * [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Ridge_and_LASSO_Outline.pdf)
 * [Ridge and LASSO Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/ridge_lasso)
 
-### Lecture 9:
+### Lecture 10:
 * [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/8_Feature_Selection_Outline.pdf)
 * [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/subset)
 
-### Lecture 10:
+### Lecture 11:
+* Feature Screening Outline
+
+### Lecture 12:
 * [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Supervised_Dim_Red_Outline.pdf)
 * [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/Supervised%20dimensional%20reduction)
+
+### Lecture 13:
+* Subsampling and Partitioning Outline
+
+### Lecture 14:
+* Rebalancing Outline
 
 ---
 ## Projects
 ### Oral Presentations - [TIME] [DATE], 2022:
 
-1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN) SLLD 1/2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
 
 **Instructions**
 
@@ -52,15 +61,16 @@ Think of this as a short conference talk. It should be polished, engaging and cl
 * _Where are things going_: elaborate on future plans; can you envision what you did during the course as the basis for a continuing project/collaboration? 
 
 _Some parameters_:
-* Plan on ~20 minutes (to leave ~10 minutes for some comments and discussion at the end of each group presentation).
-* Plan on 8-10 slides. 
-* Have a final slide (in addition to the 8-10) with a complete list of references. 
-* Group members should alternate speaking.
-* Rehearse your presentation to make sure that it fits in the allotted time and that the transitions between group members are smooth.
+* Plan on ~XX minutes.
+* Plan on ~XX slides. 
+* Have an additional final slide with a complete list of references. 
+* If you are working in a group, members should alternate speaking.
+* Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports - due on [DATE], 2022.
 
-1. Name Surname, Name Surname (SSSA Allievi/SNS Allievi/MAIN/PhD Management) SLLD 1/2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
+1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2.  
+[Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 
 **Instructions**
 
