@@ -10,7 +10,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinator**: Luca Insolia (luca.insolia@snatannapisa.it)
+**Practicum coordinator**: Luca Insolia (luca.insolia@santannapisa.it)
  
 **Language**: English
 
