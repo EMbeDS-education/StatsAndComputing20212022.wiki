@@ -6,7 +6,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 ***
 
 
-**SYLLABUS INFORMATION** (_as of March 10, 2022 –- subject to change_)
+**SYLLABUS INFORMATION** (_as of March 10, 2022 – subject to change_)
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
@@ -56,7 +56,7 @@ Slides and other support materials for this course (together with those for Appl
 
 _Note 1: given the complexities of working in groups in a blended course (see below), we will assume by default that students will work on individual projects. However, groups (and group projects) can be arranged._
 
-_Note: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports at the end of Module 2._ 
+_Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports at the end of Module 2._ 
 
 **Attendance**: The course will be given in blended mode using the rooms specified in the general calendar as well as remotely through a [Teams group](https://teams.microsoft.com/l/team/19%3a5NU0UUakvP34MwHsopHbmsq1aRWc1ZATqz64mA90A8I1%40thread.tacv2/conversations?groupId=e71e11d7-4fbc-4d96-b569-b90c0cdbf9e9&tenantId=d97360e3-138d-4b5f-956f-a646c364a01e).
 Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). For them, the two modules of the course are also accessible through the School's Moodle platform.
