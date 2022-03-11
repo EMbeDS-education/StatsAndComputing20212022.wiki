@@ -25,7 +25,7 @@
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/resampling)
 
 ---
-## Module 2 (UNDER CONSTRUCTION! posted slides are not in final version yet) 
+## Module 2 (UNDER CONSTRUCTION! posted materials are not in final version yet) 
 ### Lecture 8 and 9: 
 * [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Ridge_and_LASSO_Outline.pdf)
 * [Ridge and LASSO Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/ridge_lasso)
@@ -36,6 +36,7 @@
 
 ### Lecture 11:
 * Feature Screening Outline
+* Feature Screening Practicum
 
 ### Lecture 12:
 * [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Supervised_Dim_Red_Outline.pdf)
@@ -43,9 +44,11 @@
 
 ### Lecture 13:
 * Subsampling and Partitioning Outline
+* Subsampling and Partitioning Practicum
 
 ### Lecture 14:
 * Rebalancing Outline
+* Rebalancing Practicum
 
 ---
 ## Projects
