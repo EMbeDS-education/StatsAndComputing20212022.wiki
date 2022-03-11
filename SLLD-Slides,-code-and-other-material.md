@@ -20,7 +20,7 @@
 * [Cross Validation Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/5_Cross_Validation_Outline.pdf) 
 * [Cross Validation Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/crossvalidation)
 
-### Lecture 7:
+### Lecture 6 and 7:
 * [Resampling Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/6_Resampling_Outline.pdf)
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/resampling)
 
@@ -35,12 +35,12 @@
 * [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/subset)
 
 ### Lecture 11:
-* Feature Screening Outline
-* Feature Screening Practicum
-
-### Lecture 12:
 * [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Supervised_Dim_Red_Outline.pdf)
 * [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/Supervised%20dimensional%20reduction)
+
+### Lecture 12:
+* Feature Screening Outline
+* Feature Screening Practicum
 
 ### Lecture 13:
 * Subsampling and Partitioning Outline
