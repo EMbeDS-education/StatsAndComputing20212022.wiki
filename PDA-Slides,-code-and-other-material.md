@@ -105,6 +105,8 @@ Images, CSV files and other files necessary in some of the notebooks
     * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20212022_Class0_Module 2.xlsx)
+
 
 ### Class 4: 
 - Jupyter notebooks: 
