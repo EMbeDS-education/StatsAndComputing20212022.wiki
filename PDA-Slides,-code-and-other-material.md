@@ -95,6 +95,7 @@ Images, CSV files and other files necessary in some of the notebooks
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
+        * Alternatively,[NLP Newgroup Project](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU?usp=sharing)
 
     * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
@@ -103,7 +104,7 @@ Images, CSV files and other files necessary in some of the notebooks
 
     * [Exploratory Data Analysis (EDA) on the Titanic Dataset & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb) 
-    * [NLP Newgroup Project work](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU?usp=sharing)
+
 
 ### Class 4: 
 - Jupyter notebooks: 
