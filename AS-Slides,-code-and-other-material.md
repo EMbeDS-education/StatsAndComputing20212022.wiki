@@ -24,6 +24,8 @@ and data, sampling methods.
 * [stata do file 1](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/dataset_states.do)
 * [stata file 2](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/california.dta)
 * [stata do file 2](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/dataset_california.do)
+* [R Markdown](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/AS_linear_regression.Rmd)
 ### Lecture 5: The Generalized Linear Model
 * Introduction to the Generalized Linear Model with a Dichotomous outcome.
 * [Slides](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/6_class_12_02_21.pdf)
+* [R Markdown](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/AS/slides/AS_binary_classification.Rmd)
