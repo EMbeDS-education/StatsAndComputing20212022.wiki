@@ -11,12 +11,24 @@ You can click on the links below, or use the ones in the right-sidebar
 - [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/SLLD)
 - [Programming and Data Analytics](https://github.com/EMbeDS-education/StatsAndComputing20212022/wiki/PDA)
 
+
+---
+Interested students can participate for free in the **[MICROSOFT ARTIFICIAL INTELLIGENCE VIRTUAL WORKSHOP](https://www.santannapisa.it/it/news/microsoft-artificial-intelligence-workshop-remote) on Friday, April 1, 2022 at 2:00 p.m.**
+
+The workshop fits in the context of the teaching activities of EMbeDS on statistics, computing, and AI. It is co-organized with Microsoft and Porini SRL (Microsoft Partner).
+
+**The duration is 4 hours divided into 2 modules:**
+-  Module 1 (2 hours): **Introduction to Azure Machine Learning Workspace**
+-  Module 2 (2 hours): **Artificial Intelligence using Cognitive services**
+ 
+The course will have a purely practical focus working on real case studies and is aimed at students and researchers in our community.
+
+For more information and free registration: https://www.santannapisa.it/it/news/microsoft-artificial-intelligence-workshop-remote
+
 ---
 Interested students can find further material in the [DataCamp Academic Group](https://www.datacamp.com/groups/shared_links/fbc16c7ee770005a59002b7d815b6c6eda53b9e098ce1a50765471e5abbdea68) created for the courses
 - This resource will be available for free for about 6 months from the beginning of the courses
 - Feel free to contact [Lorenzo Testa](mailto:l.testa@santannapisa.it) for information on this.
-
-
 
 ---
 ## Disclaimer:
