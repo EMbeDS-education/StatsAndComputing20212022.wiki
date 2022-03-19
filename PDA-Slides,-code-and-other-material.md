@@ -108,20 +108,16 @@ Images, CSV files and other files necessary in some of the notebooks
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/kahoot/PDA20212022_Class0_Module2.xlsx)
 
 
-### Class 4: 
+### Class 4-6: 
 - Jupyter notebooks: 
-  - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+  - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb)
 
-### Class 5: 
-- Jupyter notebooks: 
-  - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+  - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb)
 
-### Class 6: 
-- Jupyter notebooks: 
-  - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
+  - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb)
 
 
 ### Class 7: 
