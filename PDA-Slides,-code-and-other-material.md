@@ -119,6 +119,7 @@ Images, CSV files and other files necessary in some of the notebooks
   - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb)
 
+* [Wisconsin Breast Cancer Dataset](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/PDA/jupyter/jupyterNotebooks/data/WBCD.csv)
 
 ### Class 7: 
 
