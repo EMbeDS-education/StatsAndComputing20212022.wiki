@@ -115,6 +115,7 @@ Images, CSV files and other files necessary in some of the notebooks
 
   - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb)
+    * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/assignments/M2_05PCA_TSNE_KMeans_Images_Assignments.ipynb)
 
   - [BreastCancer 3: Supervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_06BreastCancer_Supervised.ipynb)
