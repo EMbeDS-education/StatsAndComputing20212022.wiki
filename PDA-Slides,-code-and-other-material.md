@@ -125,7 +125,7 @@ Images, CSV files and other files necessary in some of the notebooks
 ### Class 7: 
 
 * KNIME material
-  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/knime/PDA.knar)
+  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/knime/Breast_Cancer_Analysis.knar)
   - [KNIME Dowload website](https://www.knime.com/downloads)
   - [KNIME Learning website](https://www.knime.com/learning)
     - [Getting started guide](https://www.knime.com/getting-started-guide)
