@@ -133,6 +133,9 @@ Images, CSV files and other files necessary in some of the notebooks
       - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
     - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
+ - If interested, you can get [KNIME certifications](https://www.knime.com/certification-program) for free
+   - Thanks to our collaborations with KNIME, we got coupon codes to obtain certifications for free.
+   - Ask us for it
 
 ### Class 8: 
 * Process-oriented Data Science: Process mining
