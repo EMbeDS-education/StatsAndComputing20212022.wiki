@@ -139,8 +139,8 @@ Images, CSV files and other files necessary in some of the notebooks
 
 ### Class 8: 
 * Process-oriented Data Science: Process mining
-  - [Notebook](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03ProcessMining.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03ProcessMining.ipynb)
+  - [Notebook](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_08ProcessMining.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_08ProcessMining.ipynb)
   - [Slides on Disco tutorial](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/ProcessMiningTutorial.pdf) ([pptx](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/ProcessMiningTutorial.pptx))
     - [Compact version with only tool-related instructions](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/ProcessMiningTutorialShortx6.pdf)
   - Necessary CSV files
