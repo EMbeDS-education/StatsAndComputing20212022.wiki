@@ -142,6 +142,9 @@ Images, CSV files and other files necessary in some of the notebooks
   - [Notebook](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyter/jupyterNotebooks/M2_03ProcessMining.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20212022/blob/main/PDA/jupyter/jupyterNotebooks/M2_03ProcessMining.ipynb)
   - [Slides](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/ProcessMiningTutorial.pptx)
+  - Necessary CSV files
+    - [Burgers](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/burgers.csv)
+    - [Purchases](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/PurchasingExample.csv)
 ---
 
 # More Materials
