@@ -26,35 +26,40 @@
 
 ---
 ## Module 2 (UNDER CONSTRUCTION! posted materials are not in final version yet) 
-### Lecture 8 and 9: 
-* [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Ridge_and_LASSO_Outline.pdf)
+### Lecture 8: 
+* [Review Outline (Linear and Generalized Linear models)](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Review_LM_GLM_Outline.pdf)
+
+### Lecture 9: 
+* [Ridge and LASSO Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/8_Ridge_and_LASSO_Outline.pdf)
 * [Ridge and LASSO Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/ridge_lasso)
 
 ### Lecture 10:
-* [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/8_Feature_Selection_Outline.pdf)
+* [Feature Selection Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Feature_Selection_Outline.pdf)
 * [Feature Selection Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/subset)
 
 ### Lecture 11:
-* [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/9_Supervised_Dim_Red_Outline.pdf)
+* [Supervised Dimension Reduction Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/10_Supervised_Dim_Red_Outline.pdf)
 * [Supervised Dimension Reduction Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/Supervised%20dimensional%20reduction)
 
 ### Lecture 12:
-* Feature Screening Outline
-* Feature Screening Practicum
+* Feature Screening Outline [TO BE POSTED]
+* Feature Screening Practicum [TO BE POSTED]
 
 ### Lecture 13:
-* Subsampling and Partitioning Outline
-* Subsampling and Partitioning Practicum
+* Subsampling, Partitioning and Rebalancing Outline [TO BE POSTED]
 
 ### Lecture 14:
-* Rebalancing Outline
-* Rebalancing Practicum
+* Project presentation session (see below)
 
 ---
 ## Projects
-### Oral Presentations - [TIME] [DATE], 2022:
+### Oral Presentations - Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi):
 
 1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
+2. [...]
+3. [...]
+
+[... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
 
 **Instructions**
 
