@@ -25,7 +25,7 @@
 * [Resampling Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/resampling)
 
 ---
-## Module 2 (UNDER CONSTRUCTION! posted materials are not in final version yet) 
+## Module 2  
 ### Lecture 8: 
 * [Review Outline (Linear and Generalized Linear models)](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/7_Review_LM_GLM_Outline.pdf)
 
@@ -49,7 +49,7 @@
 * Subsampling, Partitioning and Rebalancing Outline [TO BE POSTED]
 
 ### Lecture 14:
-* Project presentation session (see below)
+* Project Presentation Session (see below for instructions and details)
 
 ---
 ## Projects
@@ -69,15 +69,19 @@ Think of this as a short conference talk. It should be polished, engaging and cl
 * _Where are things going_: elaborate on future plans; can you envision what you did during the course as the basis for a continuing project/collaboration? 
 
 _Some parameters_:
-* Plan on ~XX minutes.
-* Plan on ~XX slides. 
+* Plan on ~20 minutes.
+* Plan on ~10-15 slides. 
 * Have an additional final slide with a complete list of references. 
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports - due on [DATE], 2022.
+### Written Reports - due on Mon May 30, 2022.
 
 1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
+2. [...]
+3. [...]
+
+[... GROUPS AND LINKS TO REPORTS TO BE POSTED HERE]
 
 **Instructions**
 
@@ -93,12 +97,13 @@ Loosely follow the format of a short journal article. Prepare the report includi
 * Discussion
   - Scientific interpretation of results, as applicable
   - Description of future plans to pursue this line of research
-* Appendix 
+* References (as complete as you can)
+* Appendix/Supplement 
   - More details on Methods
- - You may also report on techniques that you explored and discarded 
-* References (as complete as you can).
+  - More details on Results; tables and figures not reported in the main text
+  - You may also report here techniques that you explored and discarded. 
 
-Try not to exceed 15 pages, excluding Appendix and References.
+Try not to exceed 15 pages for your main text (this count does not include References and Appendix and Supplement).
 
 ---
 # Further material
