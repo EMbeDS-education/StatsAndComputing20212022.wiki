@@ -43,7 +43,7 @@
 
 ### Lecture 12:
 * [Feature Screening Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/11_Feature_Screening_Outline.pdf) 
-* Feature Screening Practicum [TO BE POSTED]
+* [Feature Screening Practicum](https://github.com/EMbeDS-education/StatsAndComputing20212022/tree/main/SLLD/practicum/screening)
 
 ### Lecture 13:
 * [Subsampling, Partitioning and Rebalancing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/12_Subsampling_Partitioning_and_Rebalancing_Outline.pdf) 
