@@ -56,7 +56,7 @@
 ### Oral Presentations - Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi):
 
 1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
-2. [...]
+2. Robserto Casaluce, Maciej Zuziak (PhD program) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Casaluca_Zuziak_users_consumption.pdf)
 3. [...]
 
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
