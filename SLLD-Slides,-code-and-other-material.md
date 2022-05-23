@@ -55,7 +55,7 @@
 ## Projects
 ### Oral Presentations - Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi):
 
-1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/filename.pdf)
+1. 1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
 2. [...]
 3. [...]
 
