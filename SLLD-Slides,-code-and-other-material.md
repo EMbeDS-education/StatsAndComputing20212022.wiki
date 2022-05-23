@@ -59,6 +59,7 @@
 2. Robserto Casaluce, Maciej Zuziak (PhD program) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Casaluca_Zuziak_users_consumption.pdf)
 3. Sara Mazzilli (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Mazzilli_risk_SarsCoV2.pdf)
 4. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Salamone_Bua_Difrancesco_world_bank.pdf)
+5. Stefania Scrofani, Caterina Manicardi e Anna Snaidero (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Manicardi_Scrofani_Snaidero_work_unionization_innovation.pdf)
 
 
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
