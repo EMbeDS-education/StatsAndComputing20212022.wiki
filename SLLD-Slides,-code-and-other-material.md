@@ -51,9 +51,9 @@
 
 ---
 ## Projects
-### Oral Presentations:
+### Oral Presentations
 ### Session 14:
-* Project Presentation Session 1, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
+* Project Presentation Session I, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
 
 1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
 2. Robserto Casaluce, Maciej Zuziak (PhD program) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Casaluce_Zuziak_users_consumption.pdf)
@@ -64,7 +64,7 @@
 7. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Orlandini_Sommariva_Tiedtke_auto_cyprus.pdf)
 
 ### Session 15:
-* Project Presentation Session 2, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
+* Project Presentation Session II, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
 8. [...]
 9. [...]
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
@@ -84,7 +84,7 @@ _Some parameters_:
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports - due on Mon June 13, 2022.
+### Written Reports - due on Mon June 13, 2022
 
 1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 2. [...]
