@@ -48,12 +48,16 @@
 ### Lecture 13:
 * [Subsampling, Partitioning and Rebalancing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/12_Subsampling_Partitioning_and_Rebalancing_Outline.pdf) 
 
-### Lecture 14:
-* Project Presentation Session (see below for instructions and details)
+### Session 14:
+* Project Presentation Session 1, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
+
+### Session 15:
+* Project Presentation Session 2, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
+
 
 ---
 ## Projects
-### Oral Presentations - Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi):
+### Oral Presentations:
 
 1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
 2. Robserto Casaluce, Maciej Zuziak (PhD program) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Casaluce_Zuziak_users_consumption.pdf)
@@ -62,6 +66,9 @@
 5. Stefania Scrofani, Caterina Manicardi e Anna Snaidero (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Manicardi_Scrofani_Snaidero_work_unionization_innovation.pdf)
 6. Pietro Carlotti, Laura Pittalis, Filippo Salmaso (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Carlotti_Pittalis_Salmaso_female_labour.pdf)
 7. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Orlandini_Sommariva_Tiedtke_auto_cyprus.pdf)
+8. [...]
+9. [...]
+[... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
 
 
 **Instructions**
@@ -78,11 +85,17 @@ _Some parameters_:
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports - due on Mon May 30, 2022.
+### Written Reports - due on Mon June 13, 2022.
 
 1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
 2. [...]
 3. [...]
+4. [...]
+5. [...]
+6. [...]
+7. [...]
+8. [...]
+9. [...]
 
 [... GROUPS AND LINKS TO REPORTS TO BE POSTED HERE]
 
