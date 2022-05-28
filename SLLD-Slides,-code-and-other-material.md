@@ -48,16 +48,12 @@
 ### Lecture 13:
 * [Subsampling, Partitioning and Rebalancing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20212022/main/SLLD/slides/12_Subsampling_Partitioning_and_Rebalancing_Outline.pdf) 
 
-### Session 14:
-* Project Presentation Session 1, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
-
-### Session 15:
-* Project Presentation Session 2, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
-
 
 ---
 ## Projects
 ### Oral Presentations:
+### Session 14:
+* Project Presentation Session 1, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
 
 1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
 2. Robserto Casaluce, Maciej Zuziak (PhD program) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Casaluce_Zuziak_users_consumption.pdf)
@@ -66,12 +62,15 @@
 5. Stefania Scrofani, Caterina Manicardi e Anna Snaidero (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Manicardi_Scrofani_Snaidero_work_unionization_innovation.pdf)
 6. Pietro Carlotti, Laura Pittalis, Filippo Salmaso (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Carlotti_Pittalis_Salmaso_female_labour.pdf)
 7. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Orlandini_Sommariva_Tiedtke_auto_cyprus.pdf)
+
+### Session 15:
+* Project Presentation Session 2, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
 8. [...]
 9. [...]
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
 
 
-**Instructions**
+**Instructions for Oral Presentations**
 
 Think of this as a short conference talk. It should be polished, engaging and clear. In terms of content, make sure you include
 * _Motivation and background_: what were the aims of your project, and what is the context – in terms of subject matter questions, and in terms of applicable statistical and computational tools. 
@@ -99,7 +98,7 @@ _Some parameters_:
 
 [... GROUPS AND LINKS TO REPORTS TO BE POSTED HERE]
 
-**Instructions**
+**Instructions for Written Reports**
 
 Loosely follow the format of a short journal article. Prepare the report including:
 * Title
