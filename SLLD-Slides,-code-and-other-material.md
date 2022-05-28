@@ -67,6 +67,7 @@
 * Project Presentation Session II, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
 8. [...]
 9. [...]
+
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
 
 
