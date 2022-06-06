@@ -65,7 +65,7 @@
 
 ### Session 15:
 * Project Presentation Session II, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
-8. [...]
+8. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cialdea_Filippone_Pianini_California.pdf)
 9. [...]
 
 [... GROUPS AND LINKS TO PRESENTATIONS TO BE POSTED HERE]
