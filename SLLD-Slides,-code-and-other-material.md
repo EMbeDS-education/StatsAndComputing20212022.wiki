@@ -85,8 +85,8 @@ _Some parameters_:
 
 ### Written Reports - due on Mon June 13, 2022
 
-1. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/SLLD Project - Bua, Di Francesco, Salamone.pdf)
-2. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/CignarellaLaniniZeppi_SLLDproject)
+1. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Bua_DiFrancesco_Salamone.pdf)
+2. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/CignarellaLaniniZeppi.pdf)
 3. [...]
 4. [...]
 5. [...]
