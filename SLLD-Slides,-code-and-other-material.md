@@ -65,7 +65,7 @@
 
 ### Session 15:
 * Project Presentation Session II, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
-8. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cialdea_Filippone_Pianini_California.pdf)
+8. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/Cialdea_Filippone_Pianini_California.pdf)
 9. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/projects/DAgostino_Pasqualini_Iowa.pdf)
 
 
@@ -85,8 +85,8 @@ _Some parameters_:
 
 ### Written Reports - due on Mon June 13, 2022
 
-1. Name Surname, Name Surname (SSSA Allievi/PhD Program) SLLD 1 and/or 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/filename.pdf)
-2. [...]
+1. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/SLLD Project - Bua, Di Francesco, Salamone.pdf)
+2. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/CignarellaLaniniZeppi_SLLDproject)
 3. [...]
 4. [...]
 5. [...]
