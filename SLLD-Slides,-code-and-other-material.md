@@ -91,7 +91,7 @@ _Some parameters_:
 4. Roberto Casaluce, Maciej Zuziak (PhD program AI & Society) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Casaluce_Zuziak.pdf)
 5. Sara Mazzilli (PhD program Data Science) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Mazzilli.pdf)
 6. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Cialdea_Filippone_Pianini.pdf)
-8. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/D_Agostino Pasqualini.pdf)
+8. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/D_Agostino_Pasqualini.pdf)
 9. [...]
 
 [... GROUPS AND LINKS TO REPORTS TO BE POSTED HERE]
