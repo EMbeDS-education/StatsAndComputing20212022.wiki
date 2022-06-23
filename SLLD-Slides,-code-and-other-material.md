@@ -90,11 +90,11 @@ _Some parameters_:
 3. Pietro Carlotti, Laura Pittalis, Filippo Salmaso (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Carlotti_Pittalis_Salmaso.pdf)
 4. Roberto Casaluce, Maciej Zuziak (PhD program AI & Society) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Casaluce_Zuziak.pdf)
 5. Sara Mazzilli (PhD program Data Science) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Mazzilli.pdf)
-6. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Cialdea_Filippone_Pianini.pdf)
+6. Gabriele Cialdea, Leonardo Filippone, Pietro Pianini (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Cialdea_Filippone_Pianini.pdf)
 7. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/D_Agostino_Pasqualini.pdf)
-8. Stefania Scrofani, Caterina Manicardi e Anna Snaidero (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/ManicardiScrofaniSnaidero.pdf)
+8. Stefania Scrofani, Caterina Manicardi, Anna Snaidero (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/ManicardiScrofaniSnaidero.pdf)
+9. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20212022/blob/main/SLLD/reports/Orlandini_Sommariva_Tiedtke.pdf)
 
-[... GROUPS AND LINKS TO REPORTS TO BE POSTED HERE]
 
 **Instructions for Written Reports**
 
