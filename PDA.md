@@ -11,7 +11,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 # SYLLABUS INFORMATION
 (_as of Jan 10, 2022 –- subject to change_)
 
-**Course responsible**: Andrea Vandin (andrea.vandin@santannapisa.it)
+**Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
 **Co-lecturer**: Daniele Licari (daniele.licari@santannapisa.it)
  
