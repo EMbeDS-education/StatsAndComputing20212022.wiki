@@ -146,6 +146,7 @@ Images, CSV files and other files necessary in some of the notebooks
   - Necessary CSV files
     - [Burgers](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/burgers.csv)
     - [Purchases](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/slides/processMining/PurchasingExample.csv)
+
 ---
 
 # More Materials
